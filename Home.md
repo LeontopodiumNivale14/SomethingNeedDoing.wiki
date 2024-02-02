@@ -10,4 +10,11 @@ This is meant to break down what is in each section/folder within the script, an
 
 [RefreshFC Points](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Allagan%20Tools%20Companions/RefreshFCPoints_McVaxius.lua) <-- Opens up the FC Menu
 
-
+## AutoRetainer Companions
+► [ArtisanCraftFor X Time_McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/ArtisanCraftForXTime_McVaxius.lua) <-- Craft for xHxM in Artisan before resuming multi
+► [ArtisanCraft X Items_McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/ArtisanCraftXItems_McVaxius.lua) <-- Craft x amount of items before resuming multi
+►[Craft Repair Kits](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/CraftRepairMats_McVaxius.lua) <-- Checks how much crystals you have and will stop when materials are low to not be able to craft and then turn multi back on. Meant for crafting repair mats via artisan quick synth
+► []() <--
+► []() <--
+► []() <--
+► []() <--
