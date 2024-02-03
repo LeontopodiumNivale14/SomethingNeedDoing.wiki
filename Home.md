@@ -59,7 +59,7 @@ This is meant to break down what is in each section/folder within the script, an
 * [buy SEAL BUFFS | Author - McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/buySEALBUFFS_McVaxius.lua)
 * [update FC points | Author - McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/updateFCpoints_McVaxius.lua) <-- purpose to update allgan tools with all your FC points from all of your FCs
 
-## Quest & Leveling
+## Quest & Leveling [WIP]
 
 * []() <-- 
 * []() <-- 
