@@ -63,9 +63,9 @@ This is meant to break down what is in each section/folder within the script, an
 
 ## Quest & Leveling [WIP]
 
-* []() <-- 
-* []() <-- 
-* []() <-- 
+* [Limsa Aetherytes | Author - Slurpe](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/LimsaAetherytes_slurpe.lua) <--  
+* [Miner + Botanist Leveling in Diadem | Author - LegendofIceman](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/Miner%20%26%20Botanist%20Leveling%20Lua_LegendofIceman.lua) <-- Full automation of Diadem, to allow leveling of an item. You need to initially click the first item you want to gather here, but afterwards can just walk away.
+* [Slupe Visland Config](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/slurpe's_visland_config.json) <-- A custom island config that Slurpe made
 * []() <-- 
 * []() <-- 
 * []() <-- 
