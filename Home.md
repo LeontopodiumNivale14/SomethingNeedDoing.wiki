@@ -50,9 +50,11 @@ This is meant to break down what is in each section/folder within the script, an
 ## Misc
 
 * [AutoBuyChocoboSkills | Author - McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AutoBuyChocoboSkills_McVaxius.lua) <-- while keeping companion window open and on skil tab itwill auto buy from the healer path.
+* [Gathering & Planting](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Gather%20%26%20Plant.lua) <-- Quick and dirty Gather/Plant script.
 * [Gil Trade | Author - Em](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/GilTrade_Em.txt) <-- Start the macro and go make a sandwich and your alt has 50M. Requires Pandora's Box Auto Numerics
 * [Idyllshire Turnin](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua) <-- To be used in tangent with [Alexander - Burden of Father (A4n) Farming](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alexander%20-%20Burden%20of%20Father%20(A4n)%20Farming.lua), this will take you to Idylleshire, turn in the raid materials -> gear, then turn then into your GC
 * [Jokes](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
+* [Moonward Gear Automation](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Moonward%20Gear%20Automation.txt) <-- Buys moonward gear from J'laskhai, so you won't have to do the menu-ing
 * [MovementChecking | Author - McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/MovementChecking_McVaxius.lua) <-- Better movement checking maybe if you have lots of visland stops
 * [NonLuaLeves | Author - McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/NonLuaLeves_McVaxius.txt) <-- regularsnd macro for weekly leves. requires some yesalready config
 * [Place Housing Items From Storage | Author - Em](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/PlaceHousingItemsFromStorage_Em.txt) <-- If you ever relocate and don't want to click 400 times to place items from your storage for Makeplace
