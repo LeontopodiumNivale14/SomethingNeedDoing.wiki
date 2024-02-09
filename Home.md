@@ -39,7 +39,7 @@ This is meant to break down what is in each section/folder within the script, an
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
-* [Relic | Author -  Em](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic_Em.lua) <-- auto gather collectables for the miner or botanist relic steps
+* [Relic | Author -  Em](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic.lua) <-- auto gather collectables for the miner or botanist relic steps
 * [Spearfishing Desynth | Author - LegendofIceman](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
 
 ## Gold Saucer
