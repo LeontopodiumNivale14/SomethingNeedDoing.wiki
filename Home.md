@@ -35,6 +35,7 @@ This is meant to break down what is in each section/folder within the script, an
 
 ## Gathering
 
+* [Ocean Fishing Automated | Author - PlottingCreeper](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/FishingRaid.lua) <-- Still a wip, but auto-ocean fishes for you, a lot of good qol features in here.
 * [Auto Ocean Fishing | Author -  McVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_McVaxius.lua) <-- Fishing leveling. auto queue. return home and turn multi back on start loading a char and then trigger this script and go afk
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
