@@ -1,904 +1,905 @@
 ActionCommands
-Void LeaveDuty()
-```lua
 
+```lua
+Void LeaveDuty()
 ```
+```lua
 Void TeleportToGCTown (Boolean useTickets = False) 
-```lua
 ```
+```lua
 Single GetRecastTimeElapsed (UInt32 actionId) 
-```lua
 ```
+```lua
 Single GetRealRecastTimeElapsed (UInt32 actionId) 
-```lua
 ```
+```lua
 Single GetRecastTime(UInt32 actionId)
-```lua
 ```
+```lua
 Single GetRealRecastTime (UInt32 actionId) 
-```lua
 ```
+```lua
 Single GetSpellCooldown (UInt32 actionId) 
-```lua
 ```
+```lua
 Single GetRealSpellCooldown (UInt32 actionId) 
-```lua
 ```
+```lua
 Int32 GetSpellCooldownInt(UInt32 actionId)
-```lua
 ```
+```lua
 Int32 GetActionStackCount(Int32 maxStacks, UInt32 actionId) 
-```lua
 ```
+```lua
 Void ExecuteAction (UInt32 actionID)
-```lua
 ```
-Void ExecuteGeneralAction (UInt32 actionID)
 ```lua
+Void ExecuteGeneralAction (UInt32 actionID)
 ```
 
 
 AddonCommands
+
+```lua
 Void OpenRouletteDuty (Byte contentRouletteID) 
-```lua
 ```
+```lua
 Void OpenRegularDuty (UInt32 cfcID) 
-```lua
 ```
+```lua
 Void SelectDuty (UInt32 dutyCode) 
-```lua
 ```
+```lua
 Void SetDFLanguageJ (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFLanguageE (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFLanguageD (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFLanguageF (Boolean state) 
-```lua
 ```
+```lua
 Void SetDF JoinInProgress (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFUnrestricted (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFLevelSync (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFMinILvl (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFSilenceEcho (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFExplorer Mode (Boolean state) 
-```lua
 ```
+```lua
 Void SetDFLimitedLeveling (Boolean state) 
-```lua
 ```
+```lua
 Int32 GetDiademAetherGaugeBarCount() 
-```lua
 ```
+```lua
 Int32 GetDDPassageProgress()
-```lua
 ```
+```lua
 Boolean IsAddonVisible(String addonName)
-```lua
 ```
+```lua
 Boolean IsNodeVisible(String addonName, Int32[] ids)
-```lua
 ```
+```lua
 Boolean IsAddonReady(String addonName)
-```lua
 ```
+```lua
 String GetToastNodeText(Int32 index, Int32[] nodeNumbers) 
-```lua
 ```
+```lua
 String GetNodeText(String addonName, Int32[] nodeNumbers) 
-```lua
 ```
+```lua
 Void SetNodeText(String addonName, String text, Int32[] ids) 
-```lua
 ```
+```lua
 String GetSelectStringText(Int32 index)
-```lua
 ```
+```lua
 String GetSelectIconStringText (Int32 index) 
-```lua
 ```
-Int32 GetNodeListCount(String addonName)
 ```lua
+Int32 GetNodeListCount(String addonName)
 ```
 
 CharacterStateCommands
+
+```lua
 Boolean IsPlayerAvailable()
-```lua
 ```
+```lua
 Boolean HasStatus(String statusName)
-```lua
 ```
+```lua
 Boolean HasStatusId(UInt32[] statusIDs)
-```lua
 ```
+```lua
 UInt32 GetStatusStackCount (UInt32 statusID)
-```lua
 ```
+```lua
 Single GetStatusTimeRemaining (UInt32 statusID)
-```lua
 ```
+```lua
 UInt32 GetStatusSourceID (UInt32 statusID)
-```lua
 ```
+```lua
 Boolean GetCharacterCondition (Int32 flagID, Boolean hasCondition = True) 
-```lua
 ```
+```lua
 String GetCharacter Name (Boolean include World = False)
-```lua
 ```
+```lua
 Boolean IsInZone (Int32 zoneID)
-```lua
 ```
+```lua
 Boolean IsLocalPlayerNull()
-```lua
 ```
+```lua
 Boolean IsPlayerDead()
-```lua
 ```
+```lua
 Boolean IsPlayerCasting() 
-```lua
 ```
+```lua
 Boolean IsMoving()
-```lua
 ```
+```lua
 Boolean IsPlayerOccupied() 
-```lua
 ```
+```lua
 UInt32 GetGil()
-```lua
 ```
+```lua
 UInt32 GetClassJobId()
-```lua
 ```
+```lua
 UInt32 GetHP()
-```lua
 ```
+```lua
 UInt32 GetMaxHP()
-```lua
 ```
+```lua
 UInt32 GetMP()
-```lua
 ```
+```lua
 UInt32 GetMaxMP()
-```lua
 ```
+```lua
 Single GetPlayer RawXPos(String character = )
-```lua
 ```
+```lua
 Single GetPlayer RawYPos (String character = ) 
-```lua
 ```
+```lua
 Single GetPlayer RawZPos(String character = ) 
-```lua
 ```
+```lua
 Int32 GetLevel(Int32 expArrayIndex = -1) 
-```lua
 ```
+```lua
 Byte GetPlayerGC () 
-```lua
 ```
+```lua
 Int32 GetFCRank()
-```lua
 ```
+```lua
 String GetFCGrandCompany() 
-```lua
 ```
+```lua
 Int32 GetFCOnlineMembers()
-```lua
 ```
+```lua
 Int32 GetFCTotalMembers()
-```lua
 ```
+```lua
 Void RequestAchievement Progress (UInt32 id) 
-```lua
 ```
+```lua
 UInt32 GetRequestedAchievementProgress() 
-```lua
 ```
+```lua
 Boolean IsAchievementComplete (Int32 id) 
-```lua
 ```
+```lua
 UInt32 GetCurrentBait()
-```lua
 ```
+```lua
 UInt16 GetLimitBreakCurrentValue()
-```lua
 ```
+```lua
 UInt32 GetLimitBreakBarValue()
-```lua
 ```
+```lua
 Byte GetLimitBreakBarCount()
-```lua
 ```
+```lua
 UInt32 GetPenaltyRemainingInMinutes()
-```lua
 ```
+```lua
 Byte GetMaelstromGCRank()
-```lua
 ```
+```lua
 Byte GetFlamesGCRank()
-```lua
 ```
+```lua
 Byte GetAddersGCRank()
-```lua
 ```
+```lua
 Void SetMaelstromGCRank (Byte rank)
-```lua
 ```
+```lua
 Void SetFlamesGCRank (Byte rank)
-```lua
 ```
+```lua
 Void SetAddersGCRank (Byte rank)
-```lua
 ```
-Boolean HasFlightUnlocked (UInt32 territory = 0)
 ```lua
+Boolean HasFlightUnlocked (UInt32 territory = 0)
 ```
 
 CraftingCommands 
+
+```lua
 Boolean IsCrafting() 
-```lua
 ```
+```lua
 Boolean IsNotCrafting()
-```lua
 ```
+```lua
 Boolean IsCollectable()
-```lua
 ```
+```lua
 String GetCondition (Boolean lower = True)
-```lua
 ```
+```lua
 Boolean HasCondition(String condition, Boolean lower = True)
-```lua
 ```
+```lua
 Int32 GetProgress()
-```lua
 ```
+```lua
 Int32 GetMaxProgress() 
-```lua
 ```
+```lua
 Boolean HasMaxProgress() 
-```lua
 ```
+```lua
 Int32 GetQuality() 
-```lua
 ```
+```lua
 Int32 GetMaxQuality() 
-```lua
 ```
+```lua
 Boolean HasMaxQuality() 
-```lua
 ```
+```lua
 Int32 GetDurability() 
-```lua
 ```
+```lua
 Int32 GetMaxDurability() 
-```lua
 ```
+```lua
 Int32 GetCp()
-```lua
 ```
+```lua
 Int32 GetMaxCp() 
-```lua
 ```
+```lua
 Int32 GetGp() 
-```lua
 ```
+```lua
 Int32 GetMaxGp()
-```lua
 ```
+```lua
 Int32 GetStep()
-```lua
 ```
+```lua
 Int32 GetPercentHQ()
-```lua
 ```
+```lua
 Boolean Needs Repair (Single below = 0)
-```lua
 ```
+```lua
 Boolean CanExtractMateria(Single within = 100)
-```lua
 ```
+```lua
 Boolean HasStats(UInt32 craftsmanship, UInt32 control, UInt32 cp)
-```lua
 ```
+```lua
 UInt32 GetProgressIncrease (UInt32 actionID)
-```lua
 ```
-UInt32 GetQualityIncrease (UInt32 actionID)
 ```lua
+UInt32 GetQualityIncrease (UInt32 actionID)
 ```
 
 EntityStateCommands
+
+```lua
 Single GetDistanceToPoint (Single x, Single y, Single z) 
-```lua
 ```
+```lua
 String GetTargetName()
-```lua
 ```
+```lua
 Single GetTargetRawXPos()
-```lua
 ```
+```lua
 Single GetTargetRawYPos()
-```lua
 ```
+```lua
 Single GetTargetRawZPos() 
-```lua
 ```
+```lua
 Boolean IsTargetCasting() 
-```lua
 ```
+```lua
 UInt32 GetTargetActionID() 
-```lua
 ```
+```lua
 UInt32 GetTargetUsedActionID() 
-```lua
 ```
+```lua
 Single GetTargetHP() 
-```lua
 ```
+```lua
 Single GetTargetMaxHP()
-```lua
 ```
+```lua
 Single GetTargetHPP()
-```lua
 ```
+```lua
 Single GetTargetRotation() 
-```lua
 ```
+```lua
 Nullable 1 GetTargetObjectKind()
-```lua
 ```
+```lua
 Nullable`1 GetTargetSubKind()
-```lua
 ```
+```lua
 Void TargetClosestEnemy (Single distance = 0)
-```lua
 ```
+```lua
 Void ClearTarget()
-```lua
 ```
+```lua
 Single GetDistanceToTarget()
-```lua
 ```
+```lua
 Boolean TargetHasStatus (UInt32 statusID)
-```lua
 ```
+```lua
 UInt32 GetTargetFateID()
-```lua
 ```
+```lua
 Boolean IsTargetMounted()
-```lua
 ```
+```lua
 Boolean IsTargetInCombat() 
-```lua
 ```
+```lua
 Byte GetTargetHuntRank() 
-```lua
 ```
+```lua
 Single GetTargetHitboxRadius() 
-```lua
 ```
+```lua
 Boolean HasTarget()
-```lua
 ```
+```lua
 String GetFocusTargetName() 
-```lua
 ```
+```lua
 Single GetFocusTargetRawXPos() 
-```lua
 ```
+```lua
 Single GetFocusTargetRawYPos() 
-```lua
 ```
+```lua
 Single GetFocusTargetRawZPos() 
-```lua
 ```
+```lua
 Boolean IsFocusTargetCasting() 
-```lua
 ```
+```lua
 UInt32 GetFocusTargetActionID() 
-```lua
 ```
+```lua
 UInt32 GetFocusTargetUsedActionID()
-```lua
 ```
+```lua
 Single GetFocusTargetHP()
-```lua
 ```
+```lua
 Single GetFocusTargetMaxHP()
-```lua
 ```
+```lua
 Single GetFocusTargetHPP()
-```lua
 ```
+```lua
 Single GetFocusTargetRotation()
-```lua
 ```
+```lua
 Void ClearFocusTarget()
-```lua
 ```
+```lua
 Single GetDistanceToFocusTarget()
-```lua
 ```
+```lua
 Boolean FocusTargetHasStatus (UInt32 statusID)
-```lua
 ```
+```lua
 UInt32 GetFocusTargetFateID()
-```lua
 ```
+```lua
 Single GetObjectRawXPos(String name)
-```lua
 ```
+```lua
 Single GetObjectRawYPos(String name) 
-```lua
 ```
+```lua
 Single GetObjectRawZPos(String name) 
-```lua
 ```
+```lua
 Single GetDistanceToObject(String name) 
-```lua
 ```
+```lua
 Boolean IsObjectCasting(String name) 
-```lua
 ```
+```lua
 UInt32 GetObjectActionID (String name)
-```lua
 ```
+```lua
 UInt32 GetObjectUsedActionID(String name) 
-```lua
 ```
+```lua
 Single GetObjectHP (String name)
-```lua
 ```
+```lua
 Single GetObjectMaxHP (String name)
-```lua
 ```
+```lua
 Single GetObjectHPP (String name)
-```lua
 ```
+```lua
 Single GetObjectRotation (String name)
-```lua
 ```
+```lua
 Boolean ObjectHasStatus (String name, UInt32 statusID) 
-```lua
 ```
+```lua
 UInt32 GetObjectFateID (String name) 
-```lua
 ```
+```lua
 Boolean DoesObjectExist(String name) 
-```lua
 ```
+```lua
 Boolean IsObjectMounted(String name) 
-```lua
 ```
+```lua
 UInt32 GetObjectDataID (String name) 
-```lua
 ```
+```lua
 Boolean IsObjectInCombat (String name) 
-```lua
 ```
+```lua
 Byte GetObjectHuntRank(String name) 
-```lua
 ```
+```lua
 Single GetObjectHitboxRadius(String name) 
-```lua
 ```
+```lua
 String GetPartyMemberName (Int32 index) 
-```lua
 ```
+```lua
 Single GetPartyMember RawXPos(Int32 index) 
-```lua
 ```
+```lua
 Single GetPartyMember RawYPos (Int32 index) 
-```lua
 ```
+```lua
 Single GetPartyMember RawZPos (Int32 index) 
-```lua
 ```
+```lua
 Single GetDistanceToPartyMember(Int32 index) 
-```lua
 ```
+```lua
 Boolean IsPartyMemberCasting(Int32 index) 
-```lua
 ```
+```lua
 UInt32 GetPartyMemberActionID(Int32 index)
-```lua
 ```
+```lua
 UInt32 GetPartyMember UsedActionID (Int32 index)
-```lua
 ```
+```lua
 Single GetPartyMember HP (Int32 index)
-```lua
 ```
+```lua
 Single GetPartyMemberMaxHP (Int32 index)
-```lua
 ```
+```lua
 Single GetPartyMemberHPP (Int32 index)
-```lua
 ```
+```lua
 Single GetPartyMember Rotation (Int32 index)
-```lua
 ```
+```lua
 Boolean PartyMemberHasStatus (Int32 index, UInt32 statusID) 
-```lua
 ```
+```lua
 Boolean IsPartyMemberMounted (Int32 index)
-```lua
 ```
+```lua
 Boolean IsPartyMember InCombat (Int32 index) 
-```lua
 ```
-Single GetBuddy TimeRemaining()
 ```lua
+Single GetBuddy TimeRemaining()
 ```
 
 IpcCommands
 
+```lua
 Nullable’1 PandoraGetFeatureEnabled(String feature)
-```lua
 ```
+```lua
 Nullable’1 PandoraGetFeatureConfigEnabled(String feature, String config)
-```lua
 ```
+```lua
 Void PandoraSetFeatureState(String feature, Boolean state)
-```lua
 ```
+```lua
 Void PandoraSetFeatureConfigState(String feature, String config, Boolean state)
-```lua
 ```
+```lua
 Void PandoraPauseFeature(String feature, Int32 ms)
-```lua
 ```
+```lua
 Void SetAutoHookState(Boolean state)
-```lua
 ```
+```lua
 Void SetAutoHookAutoGigState(Boolean state)
-```lua
 ```
+```lua
 Void SetAutoHookAutoGigSize(Int32 size)
-```lua
 ```
+```lua
 Void SetAutoHookAutoGigSpeed(Int32 speed)
-```lua
 ```
+```lua
 Void SetAutoHookPreset (String preset)
-```lua
 ```
+```lua
 Void UseAutoHookAnonymousPreset(String preset)
-```lua
 ```
+```lua
 Void DeletedSelectedAutoHookPreset()
-```lua
 ```
+```lua
 Void DeleteAl1AutoHookAnonymousPresets()
-```lua
 ```
+```lua
 Boolean DeliveroolsTurnInRunning()
-```lua
 ```
+```lua
 Boolean IsVislandRouteRunning()
-```lua
 ```
+```lua
 Boolean NavIsReady()
-```lua
 ```
+```lua
 Single NavBuildProgress()
-```lua
 ```
+```lua
 Void NavReload()
-```lua
 ```
+```lua
 Void NavRebuild()
-```lua
 ```
+```lua
 Void NavPathfind(Single x, Single y, Single z, Boolean fly = False)
-```lua
 ```
+```lua
 Boolean NavIsAutoLoad()
-```lua
 ```
+```lua
 Void NavSetAutoLoad(Boolean state)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshNearestPointX(Single x, Single y, Single z, Single halfExtentXZ, Single halfExtentY)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshNearestPointY(Single x, Single y, Single z, Single halfExtentXZ, Single halfExtentY)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshNearestPointZ(Single x, Single y, Single z, Single half€xtentXZ, Single halfExtentY)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshPointOnFloorX(Single x, Single y, Single z, Boolean allowUnlandable, Single halfExtentXZ)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshPointOnFloorY(Single x, Single y, Single z, Boolean allowUnlandable, Single halfExtentXZ)
-```lua
 ```
+```lua
 Nullable’1 QueryMeshPointOnFloorZ(Single x, Single y, Single z, Boolean allowUnlandable, Single halfExtentXZ)
-```lua
 ```
+```lua
 Void PathMoveTo(Single x, Single y, Single z, Boolean fly = False)
-```lua
 ```
+```lua
 Void PathStop()
-```lua
 ```
+```lua
 Boolean PathIsRunning()
-```lua
 ```
+```lua
 Int32 PathNumWaypoints()
-```lua
 ```
+```lua
 Boolean PathGetMovementAllowed()
-```lua
 ```
+```lua
 Void PathSetMovementAllowed(Boolean state)
-```lua
 ```
+```lua
 Boolean PathGetAlignCamera()
-```lua
 ```
+```lua
 Void PathSetAlignCamera(Boolean state)
-```lua
 ```
+```lua
 Single PathGetTolerance()
-```lua
 ```
+```lua
 Void PathSetTolerance(Single t)
-```lua
 ```
+```lua
 Void PathfindAndMoveTo(Single x, Single y, Single z, Boolean fly = False)
-```lua
 ```
+```lua
 Boolean PathfindInProgress()
-```lua
 ```
+```lua
 Void ARSetSuppressed(Boolean state)
-```lua
 ```
+```lua
 List’1 ARGetRegisteredCharacters()
-```lua
 ```
+```lua
 List’1 ARGetRegisteredEnabledCharacters()
-```lua
 ```
+```lua
 List’1 ARGetRegisteredRetainers()
-```lua
 ```
+```lua
 List’1 ARGetRegisteredEnabledRetainers()
-```lua
 ```
+```lua
 Boolean ARAnyWaitingToBeProcessed(Boolean allCharacters = False)
-```lua
 ```
+```lua
 Boolean ARRetainersWaitingToBeProcessed(Boolean allCharacters = False)
-```lua
 ```
+```lua
 Boolean ARSubsWaitingToBeProcessed(Boolean allCharacters = False)
-```lua
 ```
+```lua
 Void PauseYesAlready()
-```lua
 ```
-Void RestoreYesAlready()
 ```lua
+Void RestoreYesAlready()
 ```
 
 Quest Commands,
-Boolean IsQuestAccepted(UInt16 id)
-```lua
-```
-Boolean IsQuestComplete(UInt16 id)
-```lua
-```
-Byte GetQuestSequence(UInt16 id)
-```lua
-```
-Nullable*1 GetQuestIDByName(String name)
-```lua
-```
 
 ```lua
+Boolean IsQuestAccepted(UInt16 id)
 ```
+```lua
+Boolean IsQuestComplete(UInt16 id)
+```
+```lua
+Byte GetQuestSequence(UInt16 id)
+```
+```lua
+Nullable*1 GetQuestIDByName(String name)
+```
+
 SystemConmands
+
 ```lua
-```
 String GetClipboard()
-```lua
 ```
+```lua
 Void SetClipboard(string text)
-```lua
 ```
+```lua
 Void CrashTheGame()
-```lua
 ```
+```lua
 Void LogInfo(Object text)
-```lua
 ```
+```lua
 Void LogDebug(Object text)
-```lua
 ```
+```lua
 Void LogVerbose(Object text)
-```lua
 ```
-Boolean HasPlugin(String name)
 ```lua
+Boolean HasPlugin(String name)
 ```
 
 WorldStateCommands
 
+```lua
 Int32 GetZone1D()
-```lua
 ```
+```lua
 Single GetFlagxCoord()
-```lua
 ```
+```lua
 Single GetFlag¥Coord()
-```lua
 ```
+```lua
 Single GetFlagZone()
-```lua
 ```
+```lua
 Void SetMapFlag(UInt32 territory, Single worldX, Single worldZ)
-```lua
 ```
+```lua
 Byte GetActiveWeather1D()
-```lua
 ```
+```lua
 Int64 GetCurrentEorzeaTimestamp()
-```lua
 ```
+```lua
 Int32 GetCurrentEorzeaSecond()
-```lua
 ```
+```lua
 Int32 GetCurrentEorzeaMinute()
-```lua
 ```
+```lua
 Int32 GetCurrentEorzeaHour()
-```lua
 ```
+```lua
 List’1 GetActiveFates()
-```lua
 ```
+```lua
 UInt16 GetNearestFate()
-```lua
 ```
+```lua
 Boolean IsInFate()
-```lua
 ```
+```lua
 Single GetFateDuration(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetFateHandInCount(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetFateLocationX(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetFateLocationY(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetFateLocationZ(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetFateProgress(UInt16 fateID)
-```lua
 ```
+```lua
 Single GetContentTimeLeft()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingRoute()
-```lua
 ```
+```lua
 Byte GetCurrentOceanFishingTimeOfDay()
-```lua
 ```
+```lua
 Int32 GetCurrentOceanFishingStatus()
-```lua
 ```
+```lua
 Byte GetCurrentOceanFishingZone()
-```lua
 ```
+```lua
 Single GetCurrentOceanFishingZoneTimeLeft()
-```lua
 ```
+```lua
 Ulnt32 GetCurrentOceanFishingTimeOffset()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingWeather1D()
-```lua
 ```
+```lua
 Boolean OceanFishingIsSpectralActive()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingMission1Type()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingMission2Type()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingMission3Type()
-```lua
 ```
+```lua
 Byte GetCurrentOceanFishingMission1Goal()
-```lua
 ```
+```lua
 Byte GetCurrentOceanFishingMission2Goal()
-```lua
 ```
+```lua
 Byte GetCurrentOceanFishingMission3Goal()
-```lua
 ```
+```lua
 String GetCurrentOceanFishingMission1Name()
-```lua
 ```
+```lua
 String GetCurrentOceanFishingMission2Name()
-```lua
 ```
+```lua
 String GetCurrentOceanFishingMission3Name()
-```lua
 ```
+```lua
 Ulnt32 GetCurrentOceanFishingMission1Progress()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingMission2Progress()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingMission3Progress()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingPoints()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingScore()
-```lua
 ```
+```lua
 UInt32 GetCurrentOceanFishingTotalScore()
-```lua
 ```
+```lua
 Single GetAccursedHoardRawXx()
-```lua
 ```
+```lua
 Single GetAccursedHoardRawY()
-```lua
 ```
+```lua
 Single GetAccursedHoardRawZ()
-```lua
 ```
+```lua
 List’1 GetBronzeChestLocations()
-```lua
 ```
+```lua
 List’1 GetSilverChestLocations()
-```lua
 ```
+```lua
 List’1 GetGoldChestLocations()
-```lua
 ```
+```lua
 List’1 GetMimicChestLocations()
-```lua
 ```
+```lua
 ValueTuple*3 GetPassageLocation()
-```lua
 ```
+```lua
 List’1 GetTrapLocations()
-```lua
 ```
-List'1 GetNearbyObjectNames(Single distance = 0, Byte objectKind = 0)
 ```lua
-```
+```List'1 GetNearbyObjectNames(Single distance = 0, Byte objectKind = 0)
