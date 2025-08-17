@@ -42,3 +42,18 @@ The way it's structured is:
 -> `Config Name`: What's the name of this config? Give it something useful so people know what exactly it's for. 
 -> `default`: what's the default variable here? If it's a number, give it a number. If it's a string, give it a name, bool? True/false  
 -> `type`: 
+
+```lua
+CrafterClass                = Config.Get("CrafterClass")
+ScripColor                  = Config.Get("ScripColor")
+ArtisanListId               = Config.Get("ArtisanListId")
+ItemToBuy                   = Config.Get("ItemToBuy")
+HomeCommand                 = Config.Get("HomeCommand")
+HubCity                     = Config.Get("HubCity")
+
+Potion                      = Config.Get("Potion")
+
+Retainers                   = Config.Get("Retainers")
+GrandCompanyTurnIn          = Config.Get("GrandCompanyTurnIn")
+MinInventoryFreeSlots       = Config.Get("MinInventoryFreeSlots")
+```
